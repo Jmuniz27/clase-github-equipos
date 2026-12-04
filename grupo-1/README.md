@@ -2,4 +2,4 @@
 
 Nombre del equipo: equipo1
 
-Integrantes: Juan Andrés
+Integrantes: Juan Munizaga
