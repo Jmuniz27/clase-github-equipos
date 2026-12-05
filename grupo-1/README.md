@@ -1,5 +1,7 @@
 # Grupo 1
 
-Nombre del equipo: (pendiente)
+Nombre del equipo: equipo1
 
-Integrantes: (jefferson)
+Integrantes: 
+* (jefferson)
+* Juan Munizaga
