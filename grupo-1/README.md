@@ -1,5 +1,5 @@
 # Grupo 1
 
-Nombre del equipo: (pendiente)
+Nombre del equipo: equipo1
 
-Integrantes: (pendiente)
+Integrantes: Juan Munizaga
