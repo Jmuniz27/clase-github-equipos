@@ -2,4 +2,6 @@
 
 Nombre del equipo: equipo1
 
-Integrantes: Juan Munizaga
+Integrantes: 
+* (jefferson)
+* Juan Munizaga
