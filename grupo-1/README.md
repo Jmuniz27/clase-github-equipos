@@ -1,5 +1,5 @@
 # Grupo 1
 
-Nombre del equipo: (pendiente)
+Nombre del equipo: Equipo1
 
 Integrantes: Juan Andrés
