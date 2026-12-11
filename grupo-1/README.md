@@ -2,4 +2,4 @@
 
 Nombre del equipo: (pendiente)
 
-Integrantes: (pendiente)
+Integrantes: Juan Andrés
